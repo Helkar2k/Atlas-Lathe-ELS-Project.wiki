@@ -4,6 +4,10 @@ This project is fully based on the Clough42 ELS project which can be found here,
 
 Included in this repository is all the .STL and Fusion 360 Files I used for creating all the 3D Printed parts in this conversion, please be aware I'm a first time 3D printer and also a new user to Fusion 360, So modeling may not be fully optimized in either situation.
 
+All 3D Printed Parts are using Standard PLA Filament using a Bambu Labs A1 Printer.
+
+Click [HERE](https://github.com/Helkar2k/Atlas-Lathe-ELS-Project) For the Parts files.
+
 
 Here are all the Parts I used in this conversion, some used directly from the CLough42 Kit recommendation, others I switched via personal preference.
 
