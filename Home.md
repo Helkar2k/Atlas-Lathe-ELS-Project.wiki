@@ -1,6 +1,6 @@
 Welcome to the Atlas-Lathe-ELS-Project wiki!
 
-This project is fully based on the Clough42 ELS project which can be found here, this included a full playlist of videos going over the development of the project and lots of great information.
+This project is fully based on the Clough42 ELS project which can be found here,[Clough42 ELS Project Info](https://github.com/clough42/electronic-leadscrew) this includes a full playlist of videos going over the development of the project and a wiki with lots of great information.
 
 Included in this repository is all the .STL and Fusion 360 Files I used for creating all the 3D Printed parts in this conversion, please be aware I'm a first time 3D printer and also a new user to Fusion 360, So modeling may not be fully optimized in either situation.
 
