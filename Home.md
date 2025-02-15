@@ -17,7 +17,7 @@ Here are all the Parts I used in this conversion, some used directly from the CL
 8.  [Stepper Motor Power Cable](https://www.amazon.com/dp/B0C1YWVGTY?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 9.  [Rotary Encoder Connector](https://www.amazon.com/dp/B07D3BYXKZ?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 10.  [Rotary Encoder](https://www.amazon.com/dp/B08RS6M32J?ref=ppx_yo2ov_dt_b_fed_asin_title)
-11.  [Rotary Encoder to Spindle Timing Belt](https://www.amazon.com/dp/B0CMHZWLYV?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
+11.  [Rotary Encoder to Spindle Timing Belt](https://gavantools.com/products/2gt-450mm-225-teeth-2-pcs-timing-belt-for-3d-printer-cnc)
 12.  [Wire Ferrules](https://www.amazon.com/dp/B0BY2CS16J?ref=ppx_yo2ov_dt_b_fed_asin_title)
 13.  [Nema 34 12NM Stepper Motor & Driver](https://www.amazon.com/dp/B07411XP67?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
 14.  [Stepper Motor DC Power Supply](https://www.amazon.com/dp/B07BRRBT6K?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
