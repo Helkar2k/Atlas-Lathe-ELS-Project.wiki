@@ -8,6 +8,8 @@ All 3D Printed Parts are using Standard PLA Filament using a Bambu Labs A1 Print
 
 Click [HERE](https://github.com/Helkar2k/Atlas-Lathe-ELS-Project) For the Parts files.
 
+Click [HERE](https://youtu.be/eEDPGy7nH64) For a General Overview Video.
+
 
 Here are all the Parts I used in this conversion, some used directly from the CLough42 Kit recommendation, others I switched via personal preference.
 
